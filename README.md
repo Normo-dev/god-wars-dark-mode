@@ -4,7 +4,7 @@ Darkens bright snow, ice and selected scenery in God Wars Dungeon, including pri
 
 Adjust **Snow darkness** from **0** (original colours) to **90** (darkest). The default is **65**. Changing the setting inside the dungeon briefly reloads the map.
 
-The plugin detects **117 HD** automatically and also works with RuneLite’s standard and GPU renderers. If you use Dark Wintertodt, disable its God Wars Dungeon option to avoid applying both effects.
+The plugin detects **117 HD** automatically and also works with RuneLite’s standard and GPU renderers. 
 
 ## Screenshots
 
